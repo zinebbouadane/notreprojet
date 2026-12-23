@@ -25,7 +25,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun MyText() {
+fun MyText(s:String) {
     Text("zineb")
 }
 
